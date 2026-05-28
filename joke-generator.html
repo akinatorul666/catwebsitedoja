@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Random Joke Generator</title>
+    <link rel="stylesheet" href="joke-styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>😂 Random Joke Generator 😂</h1>
+            <p class="subtitle">Get a laugh whenever you need one!</p>
+        </header>
+
+        <main>
+            <section class="controls">
+                <button id="generateBtn" class="btn btn-primary">Generate Joke</button>
+                <button id="shareBtn" class="btn btn-secondary">Share Joke</button>
+                <button id="nextBtn" class="btn btn-secondary">Next Type</button>
+            </section>
+
+            <section class="joke-display">
+                <div id="jokeContainer" class="joke-container">
+                    <p class="loading-text">Click "Generate Joke" to get started!</p>
+                </div>
+                <div id="jokeType" class="joke-type">Type: Any</div>
+            </section>
+
+            <section class="type-selector">
+                <h3>Select Joke Type:</h3>
+                <div class="type-buttons">
+                    <button class="type-btn active" data-type="any">Any</button>
+                    <button class="type-btn" data-type="general">General</button>
+                    <button class="type-btn" data-type="programming">Programming</button>
+                    <button class="type-btn" data-type="knock-knock">Knock-Knock</button>
+                </div>
+            </section>
+
+            <section class="favorites-section">
+                <h3>Favorite Jokes</h3>
+                <div class="favorites-list" id="favoritesList">
+                    <p class="no-favorites">No favorites yet. Click the heart icon to save jokes!</p>
+                </div>
+                <button id="clearFavoritesBtn" class="btn btn-danger">Clear Favorites</button>
+            </section>
+
+            <section class="info-section">
+                <h3>About This Generator</h3>
+                <p>This joke generator uses the <a href="https://jokeapi.dev/" target="_blank">JokeAPI</a> to fetch random jokes. It supports multiple joke types and lets you save your favorites!</p>
+                <ul>
+                    <li>✨ Multiple joke categories</li>
+                    <li>💾 Save favorite jokes locally</li>
+                    <li>📱 Mobile-friendly interface</li>
+                    <li>🔄 One-click joke generation</li>
+                </ul>
+            </section>
+        </main>
+
+        <footer>
+            <p>&copy; 2026 Random Joke Generator. Powered by <a href="https://jokeapi.dev/" target="_blank">JokeAPI</a></p>
+        </footer>
+    </div>
+
+    <script src="joke-script.js"></script>
+</body>
+</html>
